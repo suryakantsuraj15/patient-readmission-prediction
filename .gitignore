@@ -1,0 +1,58 @@
+# ==============================================================================
+# Patient Readmission Prediction System - Git Ignore Configuration
+# Prevents accidental leakage of patient data, credentials, and local databases
+# ==============================================================================
+
+# 1. Sensitive Patient Data & Raw Clinical Datasets (HIPAA / Privacy Compliance)
+diabetic_data.csv
+*.csv
+!models/*.csv
+
+# 2. SQLite Database Files (Contains actual registered patient admissions)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+
+# 3. Environment Variables & Secret Credentials
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+
+# 4. Python Bytecode, Caching, & Test Logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 5. Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# 6. Operating System & IDE Specific Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime patient data and uploaded medical reports
+/database/
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
